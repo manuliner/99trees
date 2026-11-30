@@ -28,7 +28,7 @@
     "@vueuse/core": "^15.0.0",
     "@zxing/browser": "^0.2.1",
     "bcryptjs": "^3.0.3",
-    "better-sqlite3": "^12.11.1",
+    "better-sqlite3": "^13.2.0",
     "browser-image-compression": "^2.0.2",
     "drizzle-orm": "^0.45.4",
     "file-type": "^22.3.0",
