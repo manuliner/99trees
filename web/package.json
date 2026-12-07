@@ -25,7 +25,7 @@
     "@nuxt/ui": "^4.13.1",
     "@nuxtjs/i18n": "^10.8.0",
     "@pinia/nuxt": "^1.0.1",
-    "@vueuse/core": "^15.0.0",
+    "@vueuse/core": "^15.1.0",
     "@zxing/browser": "^0.2.1",
     "bcryptjs": "^3.0.3",
     "better-sqlite3": "^12.11.1",
